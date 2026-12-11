@@ -359,7 +359,7 @@
     "cours": "Autre",
     "catégorie": "Softskills",
     "nom": "Intendant scout",
-    "date": "2022-",
+    "date": "2022-2026",
     "heures_prestees": "~1200h",
     "heures_valorisees": "0h",
     "description": [
@@ -604,5 +604,17 @@
       { "lien": "ygo/interface_ygo.png", "legende": "interface graphique" },
       { "lien": "ygo/excel_ygo.png", "legende": "version excel très basique" }
     ]
+  },
+  {
+    "cours": "Gestion de données",
+    "catégorie": "Formation",
+    "nom": "ICT Technical Business Analyst",
+    "date": "14/10/2026 - 02/2027",
+    "heures_prestees": "~810h",
+    "heures_valorisees": "10h",
+    "description": [
+      "Pendant ma recherche d'emploi après avoir été diplomé, un de mes professeurs m'a proposé de suivre cette formation car elle était complémentaire à son cours. J'ai décidé de la suivre afin de rester actif et d'ajouter compétences à mon profil."
+    ],
+    "preuves": []
   }
 ]
