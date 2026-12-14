@@ -31,6 +31,16 @@ const TECH_ICON_MAP = {
   kicad: "kicad",
   micropython: "micropython",
   lightburn: "lightburn",
+  ".net": ".net",
+  "c#": "csharp",
+  camunda: "camunda",
+  jira: "jira",
+  atlassian: "atlassian",
+  clockify: "clockify",
+  mermaid: "mermaid",
+  "draw.io": "diagrams.net",
+  mariadb: "mariadb",
+  "visual paradigm": "visualparadigm",
 };
 
 function normalizeTechName(value) {
