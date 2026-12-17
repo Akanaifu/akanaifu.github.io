@@ -245,10 +245,13 @@
         "Au début du second quadrimestre de ma première, le coach de l'équipe universitaire d'ultimate Frisbee de l'Ephec m'a proposé de rejoindre son équipe. J'ai vite accroché au sport pour plusieurs raisons expliquées par après. Avant de rejoindre, je savais déjà comment lancer un frisbee grâce à mes expériences en scout, mais l'ultimate c'est bien plus que lancer d'un point A à un point B."
       ],
       [
-        "Il y a une vraie dimension tactique et physique à maîtriser. Jusqu'à ce moment, je faisais surtout des sports solo (judo, gym, vélo). Même avec ma base en lancer et mes compétences physiques, il m'a fallu lancer beaucoup plus de frisbee et apprendre à me placer sur le terrain. Je travaille encore sur ce positionnement deux ans après avoir commencé. "
+        "Il y a une vraie dimension tactique et physique à maîtriser. Jusqu'à ce moment, je faisais surtout des sports solo (judo, gym, vélo). Même avec ma base en lancer et mes compétences physiques, il m'a fallu lancer beaucoup plus de frisbee et apprendre à me placer sur le terrain. Je travaille encore sur ce positionnement deux ans après avoir commencé."
       ],
       [
-        "Ce que j'ai de l'ultimate : apprendre à connaître mes forces et mes faiblesses (sportives ou non), comment jouer en fonction de mes coéquipiers, s'adapter à différentes stratégies, etc. Je me repose souvent sur mes expériences passées quand je commence quelque chose de nouveau. Pour l'ultimate, je me suis basé sur mes réflexes du judo pour analyser et prendre une décision rapide lors des matchs, la physique que m'a apportée la gym et l'endurance du vélo. Mais ce n'est pas suffisament. Ca m'a aidé au début pour avoir un repert. Plus je progressais dans ce sport, moins je liais mes expériences d'autres sports avec mais directement ce que j'ai vécu lors de matchs ou entrainements. Lors de la deuxième année, avec l'arrivée de nouveaux joueurs, j'ai dû leurs apprendre les bases à mon tour. En les aidant, j'ai pu consolider mes bases et avancer en tant que joueur."
+        "Après avoir quitté l'Ephec, j'ai rejoint l'équipe d'Uccle : les mooncatchers. J'ai pu directement intégrer une équipe plus compétente que les débutants grâce à mes années à l'Ephec."
+      ],
+      [
+        "Ce que j'aime de l'ultimate : apprendre à connaître mes forces et mes faiblesses (sportives ou non), comment jouer en fonction de mes coéquipiers, s'adapter à différentes stratégies, etc. Je me repose souvent sur mes expériences passées quand je commence quelque chose de nouveau. Pour l'ultimate, je me suis basé sur mes réflexes du judo pour analyser et prendre une décision rapide lors des matchs, la physique que m'a apportée la gym et l'endurance du vélo. Mais ce n'est pas suffisament. Ca m'a aidé au début pour avoir un repert. Plus je progressais dans ce sport, moins je liais mes expériences d'autres sports avec mais directement ce que j'ai vécu lors de matchs ou entrainements. Lors de la deuxième année, avec l'arrivée de nouveaux joueurs, j'ai dû leurs apprendre les bases à mon tour. En les aidant, j'ai pu consolider mes bases et avancer en tant que joueur."
       ],
       [
         "Comme les autres sports, l'ultimate frisbee m'a appris des choses utiles hors du terrain : s'adapter à chacun (coéquipier comme adversaires), prises de décisions sous pression, gérer la pression, transmettre un savoir à d'autres, apprendre à connaitres de nouvelles personnes"
@@ -266,6 +269,10 @@
       {
         "lien": "frisbee/preuveParticipationEntrainementUCL.png",
         "legende": "preuve de participation à un entrainement de l'UCL"
+      },
+      {
+        "lien": "frisbee/mooncatchers.jpeg",
+        "legende": "match de division indoor dimanche 13/12/2026"
       },
       {
         "lien": "https://www.instagram.com/p/C5oUqtEIRa6/",
@@ -359,7 +366,7 @@
     "cours": "Autre",
     "catégorie": "Softskills",
     "nom": "Intendant scout",
-    "date": "2022-",
+    "date": "2022-2026",
     "heures_prestees": "~1200h",
     "heures_valorisees": "0h",
     "description": [
@@ -603,6 +610,41 @@
       { "lien": "ygo/clockify_ygo.png", "legende": "clockify mini projet" },
       { "lien": "ygo/interface_ygo.png", "legende": "interface graphique" },
       { "lien": "ygo/excel_ygo.png", "legende": "version excel très basique" }
+    ]
+  },
+  {
+    "cours": "Gestion de données",
+    "catégorie": "Formation",
+    "nom": "ICT Technical Business Analyst",
+    "date": "14/10/2026 - 02/2027",
+    "heures_prestees": "~810h",
+    "heures_valorisees": "10h",
+    "description": [
+      "Pendant ma recherche d'emploi après avoir été diplomé, un de mes professeurs m'a proposé de suivre cette formation car elle était complémentaire à son cours. J'ai décidé de la suivre afin de rester actif et d'ajouter compétences à mon profil."
+    ],
+    "preuves": []
+  },
+  {
+    "cours": "Développement informatique",
+    "catégorie": "Challenge",
+    "nom": "Advent of code 2026",
+    "date": "1/12/2026 -",
+    "heures_prestees": "",
+    "heures_valorisees": "",
+    "description": ["Résolution de CTF sous forme de calendrier de l'avent"],
+    "preuves": [
+      {
+        "lien": "https://github.com/Akanaifu/adventOfCode2026",
+        "legende": "repo github"
+      },
+      {
+        "lien": "/adventOfCode/calendar.png",
+        "legende": "calendrier adventOfCode < 8e défi"
+      },
+      {
+        "lien": "/adventOfCode/leaderboard.png",
+        "legende": "leader board 17/12/2026"
+      }
     ]
   }
 ]
