@@ -616,5 +616,28 @@
       "Pendant ma recherche d'emploi après avoir été diplomé, un de mes professeurs m'a proposé de suivre cette formation car elle était complémentaire à son cours. J'ai décidé de la suivre afin de rester actif et d'ajouter compétences à mon profil."
     ],
     "preuves": []
+  },
+  {
+    "cours": "Développement informatique",
+    "catégorie": "Challenge",
+    "nom": "Advent of code 2026",
+    "date": "1/12/2026 -",
+    "heures_prestees": "",
+    "heures_valorisees": "",
+    "description": ["Résolution de CTF sous forme de calendrier de l'avent"],
+    "preuves": [
+      {
+        "lien": "https://github.com/Akanaifu/adventOfCode2026",
+        "legende": "repo github"
+      },
+      {
+        "lien": "/adventOfCode/calendar.png",
+        "legende": "calendrier adventOfCode < 8e défi"
+      },
+      {
+        "lien": "/adventOfCode/leaderboard.png",
+        "legende": "leader board 17/12/2026"
+      }
+    ]
   }
 ]
